@@ -16,12 +16,12 @@ main:
 	mflo $t2
 	mult $t2, $s0
 	mflo $t2
-	
+	addi $t9,$zero,0x0001
 	slt $t1, $zero, $s0
-	beq $t1, 1, maior
+	beq $t1,$t9, maior
 
 menorOuIgual:
-	subi $t3, $zero, 1
+	addi $t3, $zero, 1
 	mult $t2, $s0
 	mflo $t2
 	add $t3, $t3, $t2

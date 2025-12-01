@@ -28,7 +28,7 @@ ehImpar:
 	mflo $t2
 
 	add $t3, $t3, $t2
-	add $t3, $t3, 1
+	addi $t3, $t3, 1
 	j fim
 	
 ehPar:
